@@ -4,7 +4,6 @@
 
 **这里是README.md的复读!**
 # **欢迎回家**
-![](https://github.com/SwingURM/2019pl/blob/SwingURM-images/%E6%88%91.png)
 ## 说些什么
 不要试图让一个理科生说一些什么抒情的文字（づ￣3￣）づ
 ## 计划
