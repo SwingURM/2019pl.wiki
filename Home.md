@@ -6,6 +6,6 @@
 
 Python数据分析与机器学习实战(2017-)
 
-上:https://www.bilibili.com/video/av31488867/
+[Ep001-Ep100](https://www.bilibili.com/video/av31488867/)
 
-下:https://www.bilibili.com/video/av31493765/
+[Ep101-Ep200](https://www.bilibili.com/video/av31493765/)
